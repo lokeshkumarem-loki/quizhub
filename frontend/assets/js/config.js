@@ -3,7 +3,7 @@
 //  - Opened from a static server (e.g. Live Server on :5500): talk to localhost:5000.
 //  - Deployed (Netlify): set PRODUCTION_API_URL to your Render/Railway URL + /api.
 (function () {
-  var PRODUCTION_API_URL = "https://quizhub-rxav.onrender.com/";
+  var PRODUCTION_API_URL = "https://quizhub-rxav.onrender.com/api";
   var h = location.hostname,
     p = location.port;
   var api =
