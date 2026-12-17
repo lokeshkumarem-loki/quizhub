@@ -1,0 +1,9 @@
+/* Anti-copy protections for the quiz page */
+body.quiz-locked, body.quiz-locked *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+body.quiz-locked input,body.quiz-locked textarea{-webkit-user-select:text;user-select:text}
+body.quiz-locked.away #qcard,body.quiz-locked.away .quiz-side{filter:blur(18px);pointer-events:none}
+#shield{position:fixed;inset:0;z-index:300;background:rgba(15,23,42,.92);color:#fff;display:none;place-items:center;text-align:center;padding:24px}
+#shield.show{display:grid}
+#shield .box{max-width:440px}#shield h2{margin:10px 0}#shield p{color:#CBD5E1}
+#shield .big{width:56px;height:56px;color:#FBBF24}
+@media print{body.quiz-locked *{display:none!important}}

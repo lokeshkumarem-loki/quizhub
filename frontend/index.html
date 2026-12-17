@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in | QuizHub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<div class="login-wrap">
+  <div class="card login-card">
+    <div class="brand" style="padding:0"><span class="logo"><i data-lucide="graduation-cap"></i></span>QuizHub</div>
+    <div id="picker">
+      <h1 style="margin-top:18px">Welcome to QuizHub</h1>
+      <p class="muted" style="margin:4px 0 20px">How would you like to sign in?</p>
+      <button class="role-card" data-role="admin" type="button"><span class="ico"><i data-lucide="shield-check"></i></span><span><b>Admin</b><br><span class="muted small">Manage users, quizzes and results. Password required.</span></span><i data-lucide="chevron-right"></i></button>
+      <button class="role-card" data-role="user" type="button"><span class="ico"><i data-lucide="user"></i></span><span><b>User</b><br><span class="muted small">Take quizzes with your username and full name.</span></span><i data-lucide="chevron-right"></i></button>
+    </div>
+    <div id="formsWrap" class="hidden">
+      <button class="btn ghost sm" id="back" type="button" style="margin:14px 0 4px -8px"><i data-lucide="arrow-left"></i> Change role</button>
+      <h1 id="formTitle"></h1>
+      <p class="muted" id="formSub" style="margin:4px 0 18px"></p>
+    <div class="form-error hidden" id="err" role="alert"></div>
+    <form id="userForm" novalidate>
+      <div class="field"><label for="u-username">Username</label><input id="u-username" autocomplete="username" required autocapitalize="none" placeholder="e.g. jsmith"></div>
+      <div class="field"><label for="u-fullname">Full name</label><input id="u-fullname" autocomplete="name" required placeholder="Your full name"></div>
+      <div class="field hidden" id="pwField"><label for="u-password">Password</label><input id="u-password" type="password" autocomplete="current-password"></div>
+      <button class="btn primary block" type="submit">Start</button>
+    </form>
+    <form id="adminForm" class="hidden" novalidate>
+            <div class="field"><label for="a-password">Password</label><input id="a-password" type="password" autocomplete="current-password" required></div>
+      <button class="btn primary block" type="submit">Sign in</button>
+    </form>
+    </div>
+  </div>
+</div>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/pages/login.js"></script>
+</body>
+</html>
